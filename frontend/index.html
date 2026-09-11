@@ -520,13 +520,12 @@
 <script>
   const API_BASE = "https://yojnasahay.onrender.com";
 
-  // Wake up Render server on page load — show banner if sleeping
   (async () => {
     try {
       const res = await fetch(`${API_BASE}/`, { signal: AbortSignal.timeout(8000) });
       if (res.ok) console.log("Server is awake.");
     } catch {
-      // Server is cold-starting — show a banner
+      // Server is cold-starting 
       const banner = document.querySelector('.info-banner span:last-child');
       if (banner) {
         banner.innerHTML = '⏳ is waking up, please wait <strong>30–60 seconds</strong> then refresh or send a message...';

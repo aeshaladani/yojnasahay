@@ -132,7 +132,7 @@ QDRANT_API_KEY=your_qdrant_api_key
 
 ### Run Backend
 ```bash
-uvicorn main:app --reload --port 8000
+.\venv\Scripts\python.exe -m uvicorn app.main:app --reload --port 8000
 ```
 
 ### Run Frontend
