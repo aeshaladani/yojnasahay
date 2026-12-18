@@ -2,6 +2,7 @@ from qdrant_client.models import Filter, FieldCondition, MatchText
 from app.pipeline.state import AgentState
 from app.services.qdrant import qdrant, COLLECTION
 from app.services.embedder import get_embedder
+from app.services.embedder import embed
 from app.filters.caste import apply_caste_filter
 from app.filters.gender import apply_gender_filter
 
@@ -19,7 +20,7 @@ def retrieve_schemes(state: AgentState) -> AgentState:
     if entities.get("caste"):      query_parts.append(entities["caste"])
     search_query = " ".join(query_parts)
 
-    query_vector = get_embedder().encode(search_query).tolist()
+    query_vector = embed(search_query)
 
     # Build state filter
     search_filter = None

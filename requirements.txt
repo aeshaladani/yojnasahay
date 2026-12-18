@@ -6,7 +6,7 @@ python-multipart==0.0.22
 pydantic==2.12.5
 python-dotenv==1.2.1
 qdrant-client==1.17.0
-sentence-transformers==3.0.0
+fastembed
 langchain-core==1.2.16
 langchain-groq==1.1.2
 langgraph==1.0.10

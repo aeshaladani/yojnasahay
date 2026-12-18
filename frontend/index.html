@@ -459,13 +459,13 @@
 <main>
   <div class="info-banner">
     <span>ℹ️</span>
-    <span>YojnaSahay helps you discover Central &amp; State government schemes. Type or <strong>speak</strong> in English or Hindi — click the 🎤 mic button to use voice.</span>
+    <span>YojnaSahay helps you discover Central &amp; State government schemes. Type or <strong>speak</strong> in English or Hindi - click the 🎤 mic button to use voice.</span>
   </div>
 
   <div id="chat-window">
     <div class="welcome-card" id="welcome-card">
       <div class="wc-title">🙏 Namaste! Welcome to YojnaSahay</div>
-      <p>Tell me about yourself — your state, occupation, category, and income — and I'll find the best government schemes for you.<br>You can also <strong>speak</strong> using the mic button 🎤</p>
+      <p>Tell me about yourself — your state, occupation, category, and income - and I'll find the best government schemes for you.<br>You can also <strong>speak</strong> using the mic button 🎤</p>
       <div class="welcome-chips">
         <div class="chip" onclick="sendChip(this)">I am a farmer in Bihar</div>
         <div class="chip" onclick="sendChip(this)">B.Tech student, Gujarat, General category</div>
@@ -518,7 +518,7 @@
 </footer>
 
 <script>
-  const API_BASE = "https://yojnasahay.onrender.com";
+  const API_BASE = "http://localhost:8000";
 
   (async () => {
     try {
@@ -528,7 +528,7 @@
       // Server is cold-starting 
       const banner = document.querySelector('.info-banner span:last-child');
       if (banner) {
-        banner.innerHTML = '⏳ is waking up, please wait <strong>30–60 seconds</strong> then refresh or send a message...';
+        banner.innerHTML = 'Server is waking up, please wait <strong>30-60 seconds</strong> then refresh or send a message...';
       }
     }
   })();
@@ -563,7 +563,7 @@
     document.getElementById('chat-window').innerHTML = `
       <div class="welcome-card" id="welcome-card">
         <div class="wc-title">🙏 Namaste! Welcome to YojnaSahay</div>
-        <p>Tell me about yourself — your state, occupation, category, and income — and I'll find the best government schemes for you.<br>You can also <strong>speak</strong> using the mic button 🎤</p>
+        <p>Tell me about yourself - your state, occupation, category, and income - and I'll find the best government schemes for you.<br>You can also <strong>speak</strong> using the mic button 🎤</p>
         <div class="welcome-chips">
           <div class="chip" onclick="sendChip(this)">I am a farmer in Bihar</div>
           <div class="chip" onclick="sendChip(this)">B.Tech student, Gujarat, General category</div>
@@ -650,7 +650,7 @@
       hideTyping();
       const errDiv = document.createElement('div');
       errDiv.className = 'error-bubble';
-      errDiv.textContent = '⚠️ Could not connect to YojnaSahay server. The server may be starting up — please wait 30 seconds and try again.';
+      errDiv.textContent = '⚠️ Could not connect to YojnaSahay server. The server may be starting up - please wait 30 seconds and try again.';
       document.getElementById('chat-window').appendChild(errDiv);
       console.error(err);
     } finally {
