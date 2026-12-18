@@ -516,7 +516,7 @@
 </footer>
 
 <script>
-  const API_BASE = "http://localhost:8000";
+  const API_BASE = "https://yojnasahay.onrender.com";
   
   let conversationHistory = [];
   let isLoading    = false;
@@ -634,7 +634,7 @@
       hideTyping();
       const errDiv = document.createElement('div');
       errDiv.className = 'error-bubble';
-      errDiv.textContent = '⚠️ Could not connect to YojnaSahay server. Make sure the API is running on localhost:8000.';
+      errDiv.textContent = '⚠️ Could not connect to YojnaSahay server. Make sure the API is running.';
       document.getElementById('chat-window').appendChild(errDiv);
       console.error(err);
     } finally {
